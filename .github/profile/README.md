@@ -10,7 +10,7 @@ Building secure, offline-capable enterprise software and networking infrastructu
 
 | Repository | Description | Status |
 |------------|-------------|--------|
-| [lunea](https://github.com/lunea-official/lunea) | LUNEA company website | Active |
+| [lunea](https://github.com/cads01/lunea) | LUNEA company website | Active |
 | [LAHMS](https://github.com/cads01/LAHMS) | Local App Hospital Management System — offline-first HMS | Production |
 | [netstack](https://github.com/lunea-official/netstack) | LAN Infrastructure Toolkit — device discovery, network mapping, monitoring | Planning |
 | [devforge](https://github.com/lunea-official/devforge) | Internal Development Toolchain — scaffolding, API generation, deployment | Planning |

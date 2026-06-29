@@ -9,7 +9,7 @@
 
 The official company website for **LUNEA** — a technology and networking company building secure, offline-capable enterprise software and infrastructure.
 
-👉 **Live site:** [lunea.dev](https://lunea.dev) *(when deployed)*
+👉 **Repo:** [github.com/cads01/lunea](https://github.com/cads01/lunea)
 
 ---
 
