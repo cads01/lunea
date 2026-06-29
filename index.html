@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNEA — Technology &amp; Networking Solutions</title>
+    <meta name="description" content="LUNEA builds enterprise software, networking infrastructure, and full-stack solutions. Proud creators of LAHMS — the offline-first Hospital Management System.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='2' width='28' height='28' rx='7' fill='%231e293b'/><text x='16' y='23' font-size='20' font-weight='800' fill='%230ea5e9' text-anchor='middle' font-family='system-ui'>L</text></svg>">
+</head>
+<body>
+
+    <!-- ===== NAV ===== -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+                    <rect x="2" y="2" width="36" height="36" rx="10" fill="#0ea5e9" opacity="0.12"/>
+                    <text x="20" y="27" font-size="22" font-weight="800" fill="#0ea5e9" text-anchor="middle" font-family="system-ui">L</text>
+                </svg>
+                <span>LUNEA</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#services">Services</a>
+                <a href="#trial">Free Trial</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="https://github.com/lunea-official" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
+                <a href="#trial" class="btn-primary">Request Trial</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-badge"><span></span> Building Since 2024</div>
+                    <h1>
+                        Technology &amp; Networking<br>
+                        <span class="highlight">Solutions Engineered</span><br>
+                        <span class="accent">for Impact.</span>
+                    </h1>
+                    <p>
+                        We design, build, and deploy enterprise-grade software and networking infrastructure.
+                        From hospital management systems to full-stack web platforms — everything we ship is
+                        secure, offline-capable, and built to last.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn-primary" style="padding:14px 32px;font-size:1rem;">View Our Work</a>
+                        <a href="#trial" class="btn-outline" style="padding:14px 32px;font-size:1rem;">Start Free Trial</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <strong>5+</strong>
+                            <span>Projects Delivered</span>
+                        </div>
+                        <div class="hero-stat">
+                            <strong>12+</strong>
+                            <span>Healthcare Facilities</span>
+                        </div>
+                        <div class="hero-stat">
+                            <strong>24/7</strong>
+                            <span>On-Premise Support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card-mockup">
+                        <div class="mockup-header">
+                            <div class="mockup-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="mockup-header-text">LUNEA · Project Ecosystem</span>
+                            <span style="font-size:0.75rem;color:var(--cyan);font-weight:700;">● Active</span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-row" onclick="location.href='#lahms'">
+                                <div class="icon health">🏥</div>
+                                <div class="info">
+                                    <strong>LAHMS</strong>
+                                    <span>Hospital Management System</span>
+                                </div>
+                                <span class="pill cyan">Featured</span>
+                            </div>
+                            <div class="mockup-row">
+                                <div class="icon network">🌐</div>
+                                <div class="info">
+                                    <strong>NetStack</strong>
+                                    <span>LAN Infrastructure Toolkit</span>
+                                </div>
+                                <span class="pill slate">GitHub</span>
+                            </div>
+                            <div class="mockup-row">
+                                <div class="icon tools">⚙️</div>
+                                <div class="info">
+                                    <strong>DevForge</strong>
+                                    <span>Internal Dev Toolchain</span>
+                                </div>
+                                <span class="pill slate">GitHub</span>
+                            </div>
+                            <div class="mockup-row">
+                                <div class="icon data">📊</div>
+                                <div class="info">
+                                    <strong>FlowBridge</strong>
+                                    <span>Data Integration Layer</span>
+                                </div>
+                                <span class="pill slate">Coming Soon</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-badge" style="top:8%;right:-5%;">
+                        <span style="font-size:1.25rem;">🔒</span>
+                        Offline-First
+                    </div>
+                    <div class="floating-badge" style="bottom:12%;left:-8%;">
+                        <span style="font-size:1.25rem;">⚡</span>
+                        Full Stack
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <div class="trust-bar">
+        <div class="container">
+            <p>Trusted by teams building critical infrastructure</p>
+            <div class="trust-logos">
+                <span><span class="dot"></span> Healthcare</span>
+                <span><span class="dot"></span> Finance</span>
+                <span><span class="dot"></span> Logistics</span>
+                <span><span class="dot"></span> Education</span>
+                <span><span class="dot"></span> GovTech</span>
+                <span><span class="dot"></span> Enterprise</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">About LUNEA</div>
+                <h2>We build technology that works<br><span class="highlight">without the internet.</span></h2>
+                <p>LUNEA is a technology and networking company focused on building secure, offline-capable enterprise software. Our flagship product, LAHMS, powers hospitals across Nigeria entirely on local networks — no cloud dependency, no data exposure.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon" style="background:var(--cyan-soft);color:var(--cyan-dark);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3>Offline-First Philosophy</h3>
+                    <p>Every system we build is designed to work without internet. We believe critical infrastructure should never depend on connectivity you don't control.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon" style="background:var(--cyan-soft);color:var(--cyan-dark);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Full-Stack Engineering</h3>
+                    <p>From backend APIs to frontend UIs, LAN networking to database architecture — we own the full stack and deliver end-to-end solutions.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon" style="background:var(--cyan-soft);color:var(--cyan-dark);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Security by Default</h3>
+                    <p>Device binding, role-based access, LAN-only encryption, and full audit trails. Security is not an afterthought — it's the foundation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label cyan-bg">Our Work</div>
+                <h2>Projects that make a difference.</h2>
+                <p>Every project we ship solves a real problem. Here are some of the systems we've built and deployed in production.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- LAHMS - Featured -->
+                <div class="project-card featured" id="lahms">
+                    <div class="project-popular">Flagship Product</div>
+                    <div class="project-top">
+                        <div class="project-icon">🏥</div>
+                        <span class="pill cyan">v2.4 · Production</span>
+                    </div>
+                    <h3>LAHMS</h3>
+                    <p class="project-sub">Local App Hospital Management System</p>
+                    <p class="project-desc">A fully offline, LAN-based Hospital Management System trusted by 12+ healthcare facilities. Secure messaging, ward management, payroll automation, inventory tracking, and role-based access — all running entirely on your local network with zero internet dependency.</p>
+                    <div class="project-meta">
+                        <span>🔒 Offline-First</span>
+                        <span>🏥 12+ Facilities</span>
+                        <span>👥 2.4k+ Users</span>
+                    </div>
+                    <div class="project-btns">
+                        <a href="https://github.com/cads01/LAHMS" target="_blank" rel="noopener" class="btn-outline btn-sm">GitHub</a>
+                        <a href="../obh-landing-page/index.html" class="btn-primary btn-sm">Learn More</a>
+                        <a href="../obh-landing-page/login.html" class="btn-outline btn-sm">Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- NetStack -->
+                <div class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">🌐</div>
+                        <span class="pill slate">Open Source</span>
+                    </div>
+                    <h3>NetStack</h3>
+                    <p class="project-sub">LAN Infrastructure Toolkit</p>
+                    <p class="project-desc">A collection of networking tools for managing LAN-based deployments. Includes device discovery, network mapping, bandwidth monitoring, and automated configuration for on-premise server setups.</p>
+                    <div class="project-meta">
+                        <span>📡 Device Discovery</span>
+                        <span>🗺️ Network Mapping</span>
+                    </div>
+                    <div class="project-btns">
+                        <a href="https://github.com/lunea-official/netstack" target="_blank" rel="noopener" class="btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- DevForge -->
+                <div class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">⚙️</div>
+                        <span class="pill slate">Internal Tool</span>
+                    </div>
+                    <h3>DevForge</h3>
+                    <p class="project-sub">Internal Development Toolchain</p>
+                    <p class="project-desc">An integrated toolchain for rapid full-stack development. Includes code generators, API scaffolding, database migration tools, and automated deployment scripts tailored for LAN environments.</p>
+                    <div class="project-meta">
+                        <span>⚡ Rapid Scaffolding</span>
+                        <span>📦 Auto-Deployment</span>
+                    </div>
+                    <div class="project-btns">
+                        <a href="https://github.com/lunea-official/devforge" target="_blank" rel="noopener" class="btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- FlowBridge -->
+                <div class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">📊</div>
+                        <span class="pill coral">Coming Soon</span>
+                    </div>
+                    <h3>FlowBridge</h3>
+                    <p class="project-sub">Data Integration Layer</p>
+                    <p class="project-desc">A secure data integration platform for connecting on-premise systems with each other. Enables real-time data synchronization between departments, facilities, and external partners — all through encrypted LAN tunnels.</p>
+                    <div class="project-meta">
+                        <span>🔄 Real-Time Sync</span>
+                        <span>🔐 Encrypted Tunnels</span>
+                    </div>
+                    <div class="project-btns">
+                        <a href="#trial" class="btn-outline btn-sm">Join Waitlist</a>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-cta">
+                <p>Most of our projects are open source on GitHub.</p>
+                <a href="https://github.com/lunea-official" target="_blank" rel="noopener" class="btn-outline">Visit lunea-official on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">What We Do</div>
+                <h2>End-to-end technology services<br>for your organization.</h2>
+                <p>From concept to deployment — we help you design, build, and maintain the technology infrastructure your business depends on.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-num">01</div>
+                    <h3>Custom Software Development</h3>
+                    <p>We build tailor-made enterprise applications — from hospital management systems to logistics platforms. Full-stack, offline-capable, and delivered on time.</p>
+                    <ul>
+                        <li>Web &amp; desktop applications</li>
+                        <li>REST API design &amp; development</li>
+                        <li>Database architecture &amp; optimization</li>
+                        <li>Legacy system modernization</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-num">02</div>
+                    <h3>Networking &amp; Infrastructure</h3>
+                    <p>Design and deployment of local area networks, server infrastructure, and secure communication systems for organizations that need reliability without cloud dependency.</p>
+                    <ul>
+                        <li>LAN architecture &amp; deployment</li>
+                        <li>On-premise server setup &amp; hardening</li>
+                        <li>Network security audits</li>
+                        <li>Offline-first system design</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-num">03</div>
+                    <h3>DevOps &amp; Deployment</h3>
+                    <p>Streamlined deployment pipelines, automated updates, and infrastructure-as-code for on-premise and hybrid environments. We make deployment repeatable and reliable.</p>
+                    <ul>
+                        <li>CI/CD for on-premise systems</li>
+                        <li>Automated backup &amp; recovery</li>
+                        <li>Monitoring &amp; alerting</li>
+                        <li>Infrastructure documentation</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-num">04</div>
+                    <h3>Consulting &amp; Advisory</h3>
+                    <p>Strategic technology consulting for organizations planning digital transformation. We help you choose the right architecture, stack, and deployment model for your context.</p>
+                    <ul>
+                        <li>Technology stack evaluation</li>
+                        <li>Security &amp; compliance reviews</li>
+                        <li>Digital transformation planning</li>
+                        <li>Staff training &amp; knowledge transfer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRIAL / CONTACT ===== -->
+    <section class="trial" id="trial">
+        <div class="container">
+            <div class="trial-grid">
+                <div class="trial-info">
+                    <div class="section-label cyan-bg">Start Free Trial</div>
+                    <h2>Ready to try<br><span class="highlight">LAHMS</span> at your facility?</h2>
+                    <p>Fill out the form and our team will reach out within 24 hours to help you deploy a free trial on your local network — tailored to your organization's needs.</p>
+                    <div class="trial-benefits">
+                        <div class="trial-benefit">
+                            <span class="tb-icon">✓</span>
+                            <div>
+                                <strong>30-day free trial</strong>
+                                <p>Full access to all LAHMS features. No credit card required.</p>
+                            </div>
+                        </div>
+                        <div class="trial-benefit">
+                            <span class="tb-icon">✓</span>
+                            <div>
+                                <strong>On-premise deployment</strong>
+                                <p>Our team deploys on your local server — no cloud, no hassle.</p>
+                            </div>
+                        </div>
+                        <div class="trial-benefit">
+                            <span class="tb-icon">✓</span>
+                            <div>
+                                <strong>Hands-on onboarding</strong>
+                                <p>Personalized walkthrough for your team. We don't just hand over software.</p>
+                            </div>
+                        </div>
+                        <div class="trial-benefit">
+                            <span class="tb-icon">✓</span>
+                            <div>
+                                <strong>No commitment</strong>
+                                <p>Cancel anytime during trial. Zero obligations, zero pressure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="trial-form" id="contact">
+                    <h3>Request Your Free Trial</h3>
+                    <p class="sub">We'll set up LAHMS on your local network within 48 hours.</p>
+                    <form id="trialForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tName">Full Name</label>
+                                <input id="tName" type="text" placeholder="e.g. Dr. Sarah Johnson" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="tEmail">Work Email</label>
+                                <input id="tEmail" type="email" placeholder="you@hospital.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tOrganization">Organization / Facility</label>
+                                <input id="tOrganization" type="text" placeholder="e.g. General Hospital" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="tDepartment">Department</label>
+                                <select id="tDepartment">
+                                    <option value="">Select department…</option>
+                                    <option>NICU / Pediatrics</option>
+                                    <option>Maternity / OB</option>
+                                    <option>Reception / Front Desk</option>
+                                    <option>Lab / Pharmacy</option>
+                                    <option>Accounts / Finance</option>
+                                    <option>Administration</option>
+                                    <option>IT / Technical</option>
+                                    <option>Store / Inventory</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="tPhone">Phone Number</label>
+                            <input id="tPhone" type="tel" placeholder="+234 800 000 0000">
+                        </div>
+                        <div class="form-group">
+                            <label for="tMessage">How can we help?</label>
+                            <textarea id="tMessage" placeholder="Tell us about your facility, current setup, and what you're looking for…"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-block">Submit Trial Request</button>
+                    </form>
+                    <div class="trial-success" id="trialSuccess" style="display:none;">
+                        <div class="success-icon">✓</div>
+                        <h4>Request Received!</h4>
+                        <p>Thank you! Our team will contact you within 24 hours to begin your free trial setup. You'll receive a confirmation at your email shortly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta">
+        <div class="container">
+            <h2>Have a project in mind?</h2>
+            <p>Whether you need a full hospital management system, a custom application, or networking infrastructure — let's talk about what we can build together.</p>
+            <div class="cta-btns">
+                <a href="#trial" class="btn-primary btn-white">Start Free Trial</a>
+                <a href="https://github.com/lunea-official" target="_blank" rel="noopener" class="btn-outline" style="border-color:rgba(255,255,255,0.3);color:var(--white);">Browse GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+                            <rect x="2" y="2" width="36" height="36" rx="10" fill="#0ea5e9" opacity="0.12"/>
+                            <text x="20" y="27" font-size="22" font-weight="800" fill="#0ea5e9" text-anchor="middle" font-family="system-ui">L</text>
+                        </svg>
+                        <span>LUNEA</span>
+                    </a>
+                    <p>Building enterprise technology and networking solutions. Secure, offline-capable, and built to last.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Projects</h4>
+                    <a href="#lahms">LAHMS</a>
+                    <a href="https://github.com/lunea-official/netstack" target="_blank" rel="noopener">NetStack</a>
+                    <a href="https://github.com/lunea-official/devforge" target="_blank" rel="noopener">DevForge</a>
+                    <a href="#trial">FlowBridge (Waitlist)</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="https://github.com/lunea-official" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>LAHMS</h4>
+                    <a href="https://github.com/cads01/LAHMS" target="_blank" rel="noopener">Source Code</a>
+                    <a href="../obh-landing-page/index.html">Landing Page</a>
+                    <a href="../obh-landing-page/login.html">Staff Login</a>
+                    <a href="#trial">Free Trial</a>
+                    <a href="#contact">Support</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 LUNEA. All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="mailto:hello@lunea.dev" aria-label="Email">✉</a>
+                    <a href="https://github.com/lunea-official" target="_blank" rel="noopener" aria-label="GitHub">⌂</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
